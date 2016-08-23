@@ -2,24 +2,32 @@
 
 Welcome to the DICE-Verification wiki!
 
+* [Introduction](#introduction)
+* [Prerequisites](#prerequisites)
+* [Installation](#installation)
+    * [Client](#inst-client)
+    * [Server](#inst-server)
+* [Getting Started](#getting-started)
+
+
 ## Introduction
 The DICE Verification tool (D-VerT) allows the designers to specify the design of their data-intensive applications and to automatically run safety analysis on them exploiting formal verification techniques.
 The tool is part of the DICE IDE. 
 
 
-## Prerequisites
+## <a name="prerequisites">Prerequisites</a>
 * [Eclipse Neon](https://projects.eclipse.org/releases/neon)
 * [Docker](https://docs.docker.com/engine/installation/)
 
-## Installation
+## <a name="installation">Installation</a>
 D-VerT has a Client-Server architecture: the client consists is distributed distributed as Eclipse plugin, while the server can be installed as a multi-container Docker application. 
 
-#### Client (Eclipse Plugin)
+#### <a name="inst-client">Client (Eclipse Plugin)</a>
 In the Eclipse Menu bar, select `Help -> Install New Software...` and use <http://dice-project.github.io/DICE-Verification/updates>
-#### Server (multi-container Docker application)
+#### <a name="inst-server">Server (multi-container Docker application)</a>
 Get the `docker-compose.yml` from [here](https://raw.githubusercontent.com/franco-maroni/DICE-Verification/master/installation/docker-compose.yml) or clone the [DICE-Verification](https://github.com/dice-project/DICE-Verification) repository. From the directory same directory of the file, run the `docker-compose up` command to fetch the docker images and run the server application.
 
-## Getting Started
+## <a name="getting-started">Getting Started</a> 
 Here we provide a quick overview of the usage of D-VerT. 
 Users define the design of data-intensive applications from the Papyrus modeling perspective. The figure below shows an example of design of a simple Storm topology in the Papyrus perspective. Storm topologies can be defined as DICE-Profiled UML class diagrams, in which each component of the application needs to be conveniently annotated. 
 The class diagram is defined by simply dragging and dropping elements from the palette on the right side of the IDE. 
