@@ -8,7 +8,7 @@ Welcome to the DICE-Verification wiki!
     * [Client](#inst-client)
     * [Server](#inst-server)
 * [Getting Started](#getting-started)
-
+* [Change Log](#changelog)
 
 ## Introduction
 The DICE Verification tool (D-VerT) allows the designers to specify the design of their data-intensive applications and to automatically run safety analysis on them exploiting formal verification techniques.
@@ -62,3 +62,16 @@ Next, the user can select the time bound against which run the verification, the
  button.
 
 ![Run Verification](https://github.com/dice-project/DICE-Verification/blob/master/docs/imgs/5-run_verification.png)
+
+
+
+## <a name="changelog">Change Log</a>
+All notable changes to this project will be documented in this section.
+
+The format is based on [Keep a Changelog](http://keepachangelog.com/) 
+and this project adheres to [Semantic Versioning](http://semver.org/).
+
+### [Unreleased]
+#### Added
+* D-VerT server is now available as Docker multi-container application
+* D-VerT Eclipse plugin now supports the new version of DICE Profile
