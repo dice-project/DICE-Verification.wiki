@@ -1,4 +1,4 @@
-# DICE-Verification Tool (D-VerT)
+# <a name="home-top">DICE-Verification Tool (D-VerT)</a>
 
 Welcome to the DICE-Verification wiki!
 
@@ -10,16 +10,17 @@ Welcome to the DICE-Verification wiki!
 * [Getting Started](#getting-started)
 * [Change Log](#changelog)
 
-## Introduction
+
+## Introduction [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
 The DICE Verification tool (D-VerT) allows the designers to specify the design of their data-intensive applications and to automatically run safety analysis on them exploiting formal verification techniques.
 The tool is part of the DICE IDE. 
 
 
-## <a name="prerequisites">Prerequisites</a>
+## <a name="prerequisites">Prerequisites</a> [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
 * [Eclipse Neon](https://projects.eclipse.org/releases/neon)
 * [Docker](https://docs.docker.com/engine/installation/)
 
-## <a name="installation">Installation</a>
+## <a name="installation">Installation</a> [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
 D-VerT has a Client-Server architecture: the client consists is distributed distributed as Eclipse plugin, while the server can be installed as a multi-container Docker application. 
 
 #### <a name="inst-client">Client (Eclipse Plugin)</a>
@@ -27,7 +28,7 @@ In the Eclipse Menu bar, select `Help -> Install New Software...` and use <http:
 #### <a name="inst-server">Server (multi-container Docker application)</a>
 Get the `docker-compose.yml` from [here](https://raw.githubusercontent.com/franco-maroni/DICE-Verification/master/installation/docker-compose.yml) or clone the [DICE-Verification](https://github.com/dice-project/DICE-Verification) repository. From the directory same directory of the file, run the `docker-compose up` command to fetch the docker images and run the server application.
 
-## <a name="getting-started">Getting Started</a> 
+## <a name="getting-started">Getting Started</a>  [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
 Here we provide a quick overview of the usage of D-VerT. 
 Users define the design of data-intensive applications from the Papyrus modeling perspective. The figure below shows an example of design of a simple Storm topology in the Papyrus perspective. Storm topologies can be defined as DICE-Profiled UML class diagrams, in which each component of the application needs to be conveniently annotated. 
 The class diagram is defined by simply dragging and dropping elements from the palette on the right side of the IDE. 
@@ -58,14 +59,18 @@ Next, the user can select the time bound against which run the verification, the
 
 ![Launch Configuration Overview](https://github.com/dice-project/DICE-Verification/blob/master/docs/imgs/4-launch_config_overview.png)
 
-* Once all the parameters are valued, it is possible to run the verification task from by selecting the `Run`
- button.
-
+* Once all the parameters are valued, it is possible to run the verification task by selecting the `Run`
+ button. 
 ![Run Verification](https://github.com/dice-project/DICE-Verification/blob/master/docs/imgs/5-run_verification.png)
 
+* The verification task is now running on the D-VerT server. A browser tab immediately opens in the DICE IDE, showing the DICE Server dashboard. The dashboard lists all the verification tasks running or already completed on the Server. D-VerT Server Dashboard is reachable by default at port 5000 of the server. In case of local instantiation of the server, simply open [`http://localhost:5000`](http://localhost:5000) on a browser to get to the D-VerT Server Dashboard.
+
+![D-VerT Server Dashboard](https://github.com/dice-project/DICE-Verification/blob/master/docs/imgs/6-server_dashboard.png)
+ 
 
 
-## <a name="changelog">Change Log</a>
+
+## <a name="changelog">Change Log</a> [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
 All notable changes to this project will be documented in this section.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) 
