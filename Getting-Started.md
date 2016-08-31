@@ -1,4 +1,3 @@
-## <a name="getting-started">Getting Started</a> 
 Here we provide a quick overview of the usage of D-VerT. 
 Users define the design of data-intensive applications from the Papyrus modeling perspective. The figure below shows an example of design of a simple Storm topology in the Papyrus perspective. Storm topologies can be defined as DICE-Profiled UML class diagrams, in which each component of the application needs to be conveniently annotated. 
 The class diagram is defined by simply dragging and dropping elements from the palette on the right side of the IDE. 
