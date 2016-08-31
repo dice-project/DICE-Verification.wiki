@@ -5,12 +5,14 @@ Welcome to the DICE-Verification wiki!
 ##Index
 
 * [Introduction](#introduction)
-* [Prerequisites](#prerequisites)
-* [Installation](#installation)
-    * [Client](#inst-client)
-    * [Server](#inst-server)
-* [Getting Started](#getting-started)
-* [Change Log](#changelog)
+* [Prerequisites](https://github.com/dice-project/DICE-Verification/wiki/Prerequisites)
+* [Installation](https://github.com/dice-project/DICE-Verification/wiki/Installation)
+    * [Client](https://github.com/dice-project/DICE-Verification/wiki/Installation/#inst-client)
+    * [Server](https://github.com/dice-project/DICE-Verification/wiki/Installation/#inst-server)
+* [Getting Started](https://github.com/dice-project/DICE-Verification/wiki/Getting-Started)
+* [Change Log](https://github.com/dice-project/DICE-Verification/wiki/Change-Log)
+
+
 
 
 ## Introduction [![](https://github.com/dice-project/DICE-Verification/blob/master/docs/icons/back-to-top.ico)](#home-top)
