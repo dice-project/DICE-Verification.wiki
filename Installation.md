@@ -1,4 +1,3 @@
-## <a name="installation">Installation</a> 
 D-VerT has a Client-Server architecture: the client consists is distributed distributed as Eclipse plugin, while the server can be installed as a multi-container Docker application. 
 
 #### <a name="inst-client">Client (Eclipse Plugin)</a>
