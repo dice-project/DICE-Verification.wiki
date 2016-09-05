@@ -11,7 +11,7 @@ Welcome to the DICE-Verification wiki!
     * [Server](https://github.com/dice-project/DICE-Verification/wiki/Installation/#inst-server)
 * [Getting Started](https://github.com/dice-project/DICE-Verification/wiki/Getting-Started)
 * [Change Log](https://github.com/dice-project/DICE-Verification/wiki/Change-Log)
-
+* [Troubleshooting](https://github.com/dice-project/DICE-Verification/wiki/Troubleshooting)
 
 
 
