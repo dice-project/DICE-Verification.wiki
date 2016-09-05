@@ -3,4 +3,4 @@
 * [Installation](https://github.com/dice-project/DICE-Verification/wiki/Installation)
 * [Getting Started](https://github.com/dice-project/DICE-Verification/wiki/Getting-Started)
 * [Change Log](https://github.com/dice-project/DICE-Verification/wiki/Change-Log)
-
+* [Troubleshooting](https://github.com/dice-project/DICE-Verification/wiki/Troubleshooting)
