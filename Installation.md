@@ -3,5 +3,5 @@ D-VerT has a Client-Server architecture: the client consists is distributed dist
 #### <a name="inst-client">Client (Eclipse Plugin)</a>
 In the Eclipse Menu bar, select `Help -> Install New Software...` and use <http://dice-project.github.io/DICE-Verification/updates>
 #### <a name="inst-server">Server (multi-container Docker application)</a>
-Clone the [DICE-Verification](https://github.com/dice-project/DICE-Verification) repository. From the installation directory, run the `docker-compose up --build` command to build the docker images and run the server application.
+Clone the [DICE-Verification](https://github.com/dice-project/DICE-Verification) repository. From the `d-vert-server` directory, run the `docker-compose up --build` command to build the docker images and run the server application.
 
