@@ -1,3 +1,8 @@
-* [Eclipse Neon](https://projects.eclipse.org/releases/neon)
+### D-VerT Server:
 * [Docker](https://docs.docker.com/engine/installation/)
+* [Docker Compose](https://docs.docker.com/compose/install/)
+
+### D-VerT Client (Standalone mode):
+* [Eclipse Neon](https://projects.eclipse.org/releases/neon)
 * [DICE Profiles](https://github.com/dice-project/DICE-Profiles/wiki/Installation)
+
