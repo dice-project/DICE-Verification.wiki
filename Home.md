@@ -2,7 +2,7 @@
 
 Welcome to the DICE-Verification wiki!
 
-##Index
+## Index
 
 * [Introduction](#introduction)
 * [Prerequisites](https://github.com/dice-project/DICE-Verification/wiki/Prerequisites)
