@@ -1,5 +1,10 @@
-Here we provide a quick overview of the usage of D-VerT. 
-Users define the design of data-intensive applications from the Papyrus modeling perspective. The figure below shows an example of design of a simple Storm topology in the Papyrus perspective. Storm topologies can be defined as DICE-Profiled UML class diagrams, in which each component of the application needs to be conveniently annotated. 
+Here we provide a quick overview of the usage of D-VerT for the currently supported data-intensive technologies: Apache Storm (data streaming applications) and Apache Spark (batch applications). 
+In both the cases users start by defining the design of data-intensive applications from the Papyrus modeling perspective. 
+
+
+## Verification of Storm topologies
+
+The figure below shows an example of design of a simple Storm topology in the Papyrus perspective. Storm topologies can be defined as DICE-Profiled UML class diagrams, in which each component of the application needs to be conveniently annotated. 
 The class diagram is defined by simply dragging and dropping elements from the palette on the right side of the IDE. 
 
 
@@ -36,3 +41,4 @@ Next, the user can select the time bound against which run the verification, the
 
 ![D-VerT Server Dashboard](https://github.com/dice-project/DICE-Verification/blob/master/docs/imgs/6-server_dashboard.png)
  
+## Verification of Spark DAGs
